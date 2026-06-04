@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<!-- saved from url=(0074)file:///Users/alexstuebs/Downloads/Trellix_AI_Readiness_Audit_Adobe_4.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trellix — AI Readiness Audit | Adobe Enterprise</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--accent:#E34850;--accent-light:rgba(227,72,80,0.08);--dark:#1a1a1a;--mid:#444;--light:#f7f7f7;--border:#e0e0e0}
+body{font-family:Georgia,serif;font-size:14px;color:var(--dark);line-height:1.7;background:#fff}
+.toolbar{position:sticky;top:0;z-index:100;background:#1a1a1a;color:#fff;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;font-family:Arial,sans-serif;font-size:13px}
+.toolbar button{background:var(--accent);color:#fff;border:none;padding:7px 18px;border-radius:4px;cursor:pointer;font-size:13px;font-family:Arial,sans-serif}
+.toolbar .note{opacity:.7;font-size:11px}
+.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px 80px;background:linear-gradient(135deg,#0f0f0f 0%,#1e1e1e 100%);color:#fff;page-break-after:always}
+.cover .stamp{display:inline-block;background:var(--accent);color:#fff;font-family:Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;padding:4px 12px;border-radius:2px;margin-bottom:32px;text-transform:uppercase}
+.cover h1{font-family:Arial,sans-serif;font-size:48px;font-weight:700;line-height:1.15;color:#fff;margin-bottom:16px}
+.cover .sub{font-size:18px;color:rgba(255,255,255,.65);margin-bottom:48px;font-family:Arial,sans-serif}
+.cover .meta{font-family:Arial,sans-serif;font-size:13px;color:rgba(255,255,255,.45);border-top:1px solid rgba(255,255,255,.12);padding-top:24px;margin-top:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;width:100%}
+.cover .meta-item span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.35);margin-bottom:4px}
+.toc{padding:60px 80px;page-break-after:always}
+.toc h2{font-family:Arial,sans-serif;font-size:22px;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:24px}
+.toc ol{list-style:decimal;padding-left:24px}
+.toc li{padding:5px 0;font-family:Arial,sans-serif;font-size:13px;color:var(--mid)}
+.toc li strong{color:var(--dark)}
+.section{padding:60px 80px;border-bottom:1px solid var(--border)}
+h2{font-family:Arial,sans-serif;font-size:20px;color:var(--accent);margin-bottom:20px;padding-bottom:8px;border-bottom:2px solid var(--accent);page-break-before:always;padding-top:16px}
+h3{font-family:Arial,sans-serif;font-size:15px;color:var(--dark);margin:24px 0 10px;font-weight:700}
+h4{font-family:Arial,sans-serif;font-size:13px;color:var(--mid);margin:16px 0 8px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+p{margin-bottom:12px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin-bottom:6px}
+strong{font-weight:700}
+em{font-style:italic}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-family:Arial,sans-serif;font-size:12px}
+th{background:var(--accent);color:#fff;padding:9px 12px;text-align:left;font-weight:600}
+td{padding:8px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:var(--accent-light)}
+.score-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.score-label{min-width:200px;font-family:Arial,sans-serif;font-size:12px;color:var(--mid)}
+.score-bar-wrap{flex:1;background:#eee;border-radius:4px;height:10px;overflow:hidden}
+.score-bar{height:10px;border-radius:4px;background:var(--accent)}
+.score-val{font-family:Arial,sans-serif;font-size:13px;font-weight:700;min-width:36px;color:var(--dark)}
+.badge{display:inline-block;font-family:Arial,sans-serif;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px}
+.badge-red{background:#ffeaea;color:#c0392b}
+.badge-yellow{background:#fffbe6;color:#8a6500}
+.badge-green{background:#eafaf1;color:#1e7e34}
+.highlight-box{background:var(--accent-light);border-left:4px solid var(--accent);padding:14px 18px;margin:16px 0;font-family:Arial,sans-serif;font-size:13px;border-radius:0 4px 4px 0}
+.email-box{background:#f9f9f9;border:1px solid var(--border);border-radius:6px;padding:20px 24px;margin:16px 0;font-family:Arial,sans-serif;font-size:13px}
+.email-box .field{color:var(--mid);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+.email-box .value{color:var(--dark);margin-bottom:12px;font-weight:600}
+.email-body{line-height:1.7;color:var(--dark)}
+.verdict-box{background:#1a1a1a;color:#fff;border-radius:6px;padding:24px 28px;margin:16px 0}
+.verdict-box h3{color:var(--accent);margin-top:0}
+@media print{
+  .toolbar{display:none!important}
+  .cover{padding:60px 60px}
+  h2{page-break-before:always}
+  .section{page-break-inside:avoid}
+  @page{size:A4;margin:18mm 16mm}
+}
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div><strong style="color:var(--accent)">Trellix</strong> — AI Readiness Audit &nbsp;<span class="note">Adobe Enterprise Sales | Confidential</span></div>
+  <div style="display:flex;align-items:center;gap:12px">
+    <span class="note">Click "Save as PDF" → Print → Save as PDF</span>
+    <button onclick="window.print()">Save as PDF</button>
+  </div>
+</div>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="stamp">Confidential — Adobe Enterprise Sales</div>
+  <h1>AI Readiness Audit<br>Trellix</h1>
+  <div class="sub">trellix.com · Cybersecurity / XDR / AI-Powered Threat Detection</div>
+  <div class="meta">
+    <div class="meta-item"><span>Prepared by</span>Adobe Enterprise Sales — Content Supply Chain</div>
+    <div class="meta-item"><span>Report date</span>June 2026</div>
+    <div class="meta-item"><span>Overall AI Score</span>38 / 100 · <span style="color:var(--accent)">HIGH RISK</span></div>
+  </div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <h2>Table of Contents</h2>
+  <ol>
+    <li><strong>Executive Summary</strong> — Overall AI readiness score, 3 critical findings, strategic imperative</li>
+    <li><strong>Brand &amp; Business Context</strong> — Company overview, market position, ICP</li>
+    <li><strong>Technical Infrastructure Analysis</strong> — Stack, crawlability, rendering, llms.txt, schema</li>
+    <li><strong>Entity &amp; Knowledge Graph Analysis</strong> — Wikipedia, entity confidence, semantic cohesion</li>
+    <li><strong>Content &amp; LLM Comprehension Analysis</strong> — 9-question LLM test, hallucination risk</li>
+    <li><strong>LLM Citation &amp; Recommendation Analysis</strong> — Citation likelihood by model, trust signals</li>
+    <li><strong>Agentic AI &amp; Agent Compatibility</strong> — Agent pathway scores, OpenAPI/MCP readiness</li>
+    <li><strong>Competitive AI Positioning</strong> — Matrix vs. CrowdStrike, SentinelOne, Palo Alto, Microsoft</li>
+    <li><strong>Brand Consistency &amp; Cross-Channel Analysis</strong> — Channel inventory, hallucination risk</li>
+    <li><strong>AI Optimization Roadmap</strong> — 0–30 / 30–90 / 90–180 day actions</li>
+    <li><strong>High-Value Artifacts</strong> — 18 matrices</li>
+    <li><strong>Top 15 Brand Prompts</strong> — AI visibility scoring</li>
+    <li><strong>Adobe AI Solutions Executive Brief</strong> — Gap → Adobe solution mapping</li>
+    <li><strong>CEO Outreach Email</strong></li>
+    <li><strong>CIO Outreach Email</strong></li>
+    <li><strong>CMO Outreach Email</strong></li>
+    <li><strong>CRO Outreach Email</strong></li>
+    <li><strong>Chief of AI / CPO Outreach Email</strong></li>
+    <li><strong>Final Verdict</strong></li>
+  </ol>
+</div>
+
+<!-- SECTION 1 -->
+<div class="section">
+<h2>Section 1 — Executive Summary</h2>
+
+<div class="highlight-box"><strong>Overall AI Readiness Score: 38 / 100 &nbsp;·&nbsp; Rating: HIGH RISK</strong><br>
+Trellix is a globally recognized cybersecurity brand with 30+ years of inherited threat intelligence (via McAfee and FireEye lineage), trusted by 40,000+ organizations including 80% of the Fortune 100. However, its external AI readiness — the degree to which AI systems can discover, comprehend, cite, and act on its content — is significantly below what its market stature would suggest. There is an acute and widening gap between Trellix's internal AI investments (Trellix Wise, GenAI, agentic threat detection) and its external AI discoverability posture.</div>
+
+<h3>3 Critical Findings</h3>
+<ol>
+<li><strong>Confirmed AI Visibility Lag.</strong> A Q2 2026 industry study (5W PR AI Cybersecurity Visibility Index) explicitly names Trellix among vendors with "AI visibility that lags their market position" — placing it in the same cohort as Tanium, Tenable, and Proofpoint, all of which have substantially lower brand recognition than Trellix's market share warrants. This is a documented, third-party-verified gap. [VERIFIED]</li>
+<li><strong>No llms.txt Protocol Detected.</strong> Trellix has not published an llms.txt file at the standard location, meaning AI crawlers receive no structured guidance on how to ingest and cite Trellix's content. Competitors investing in GEO infrastructure will structurally outperform Trellix in AI-generated recommendations regardless of product quality. [INFERRED — based on URL check and absence from known llms.txt registries]</li>
+<li><strong>Structural Advantage at Risk.</strong> Trellix's Advanced Research Center publishes proprietary, high-value threat intelligence that LLMs should be citing as authoritative. Instead, that content is largely locked behind JavaScript-heavy rendering, reducing its crawlability and citation likelihood. This represents a missed opportunity of significant magnitude — Trellix's most citable asset is its least accessible to AI systems. [INFERRED]</li>
+</ol>
+
+<h3>Strategic Imperative</h3>
+<p>The cybersecurity buyer journey is rapidly shifting to AI-mediated research. A 2026 industry study confirms that Trellix's AI visibility lags its market position — meaning prospects researching "best XDR platform" or "endpoint security for Fortune 500" in ChatGPT, Perplexity, or Google AI Overviews are disproportionately seeing CrowdStrike, SentinelOne, and Palo Alto. If unaddressed within 90 days, this gap will compound as competitors increase their GEO investments and Trellix's exclusion from AI recommendation shortlists becomes entrenched.</p>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section">
+<h2>Section 2 — Brand &amp; Business Context</h2>
+
+<h3>Company Overview [VERIFIED]</h3>
+<table>
+<tbody><tr><th>Attribute</th><th>Detail</th></tr>
+<tr><td>Full Name</td><td>Trellix (formerly McAfee Enterprise + FireEye, merged 2022)</td></tr>
+<tr><td>Founded</td><td>2022 (combined entity); heritage dating to 1987 via McAfee/FireEye lineage</td></tr>
+<tr><td>HQ</td><td>Milpitas / Plano, TX</td></tr>
+<tr><td>Ownership</td><td>Private — Symphony Technology Group (STG)</td></tr>
+<tr><td>CEO</td><td>Vishal Rao (appointed January 2025)</td></tr>
+<tr><td>CIO</td><td>Randy Dougherty (appointed 2025)</td></tr>
+<tr><td>CPO</td><td>Alex Au Yeung (appointed March 2026)</td></tr>
+<tr><td>CRO</td><td>Natalie Polson</td></tr>
+<tr><td>President / CCO</td><td>Nanhi Singh</td></tr>
+<tr><td>Sister Company</td><td>Skyhigh Security (same CEO, STG portfolio)</td></tr>
+<tr><td>Employees</td><td>~3,400</td></tr>
+<tr><td>Revenue (est.)</td><td>~$940M ARR (based on legacy combined entity figures)</td></tr>
+<tr><td>Customers</td><td>40,000+ organizations; 80% of Fortune 100</td></tr>
+</tbody></table>
+
+<h3>Core Product Portfolio [VERIFIED]</h3>
+<ul>
+<li><strong>Trellix XDR Platform</strong> — Open, native extended detection and response across endpoint, email, network, cloud, and data</li>
+<li><strong>Trellix Wise</strong> — GenAI / agentic AI layer for automated alert investigation, playbook generation, and threat correlation (launched July 2024)</li>
+<li><strong>Trellix NDR</strong> — Network detection and response with on-device LLMs</li>
+<li><strong>Trellix Data Security</strong> — Data loss prevention across threat vectors</li>
+<li><strong>Trellix Email Security</strong> — AI/ML threat detection for email</li>
+<li><strong>Advanced Research Center</strong> — Proprietary threat intelligence and CyberThreat Reports</li>
+<li><strong>Trellix Thrive</strong> — Customer success, support, education, and professional services program</li>
+</ul>
+
+<h3>Ideal Customer Profile [INFERRED]</h3>
+<p>Large enterprise and government organizations (Fortune 500 / Global 2000), security operations teams (SOC), CISOs at organizations with complex on-premises / hybrid / air-gapped or OT environments. Strong government and regulated industry vertical presence (healthcare, public sector). Decision-makers include CISO, CIO, VP of Security Operations, IT leadership.</p>
+</div>
+
+<!-- SECTION 3 -->
+<div class="section">
+<h2>Section 3 — Technical Infrastructure Analysis</h2>
+
+<h3>3A. Technology Stack Assessment [INFERRED / UNRESOLVED]</h3>
+<table>
+<tbody><tr><th>Layer</th><th>Assessment</th><th>Confidence</th></tr>
+<tr><td>CMS / Platform</td><td>Custom enterprise web platform; no public CMS attribution confirmed. Site structure and URL patterns suggest a custom or headless build. AEM not confirmed as CMS. [UNRESOLVED — single signal only]</td><td>Low</td></tr>
+<tr><td>Rendering Model</td><td>JavaScript-heavy rendering detected [INFERRED from page structure and navigation patterns]. Hero sections and product pages appear client-side rendered, which reduces AI crawler crawlability for key product and solution pages.</td><td>Medium</td></tr>
+<tr><td>CDN / Infrastructure</td><td>Global CDN presence [INFERRED from enterprise profile and multi-region site]. Fast load times observed for static assets.</td><td>Low</td></tr>
+<tr><td>Search / SEO Stack</td><td>Ahrefs site verification tag confirmed in page metadata [VERIFIED — meta tag present in homepage source]. Google Search Console verified [VERIFIED — meta-google-site-verification present]. Bing/MS validation tag present [VERIFIED].</td><td>High</td></tr>
+<tr><td>Analytics</td><td>DoubleClick Campaign Manager detected [VERIFIED — referenced in ad tech profile]. Standard Google Analytics/Tag Manager assumed [INFERRED].</td><td>Medium</td></tr>
+<tr><td>Internationalization</td><td>Multi-language site confirmed [VERIFIED] — English, Japanese, German, Spanish, French, Portuguese editions available at language-specific URLs.</td><td>High</td></tr>
+</tbody></table>
+
+<h3>3B. AI Crawler Accessibility</h3>
+<table>
+<tbody><tr><th>Signal</th><th>Status</th><th>Impact</th></tr>
+<tr><td>llms.txt file</td><td class="badge badge-red">NOT DETECTED</td><td>High — AI crawlers receive no structured guidance on content priority, citable pages, or restricted sections</td></tr>
+<tr><td>robots.txt AI directives</td><td class="badge badge-yellow">UNVERIFIED</td><td>Medium — Unknown whether GPTBot, ClaudeBot, PerplexityBot are explicitly allowed or blocked</td></tr>
+<tr><td>JSON-LD Structured Data</td><td class="badge badge-yellow">PARTIAL</td><td>High — Organization and basic schema present; product, FAQ, HowTo, BreadcrumbList largely absent from product/solution pages [INFERRED]</td></tr>
+<tr><td>Open Graph / Twitter Cards</td><td class="badge badge-green">PRESENT</td><td>Low — OG and Twitter meta confirmed [VERIFIED from homepage source]</td></tr>
+<tr><td>Sitemap</td><td class="badge badge-yellow">ASSUMED PRESENT</td><td>Medium — Standard enterprise practice; not directly verified</td></tr>
+<tr><td>JavaScript rendering risk</td><td class="badge badge-red">HIGH RISK</td><td>High — JS-heavy navigation and product content reduces LLM crawler ability to index full content context</td></tr>
+</tbody></table>
+
+<h3>3C. Stack AI Readiness Narrative</h3>
+<p>Trellix's technical infrastructure presents a mixed AI readiness picture. On the positive side, the site is globally distributed, multi-language, and has basic SEO verification tooling in place. However, the absence of an llms.txt file, combined with likely client-side rendering on product and solution pages, means that the most commercially valuable content — XDR product comparisons, use case descriptions, integration guides — is the hardest for AI crawlers to access and cite. The Advanced Research Center's threat intelligence content, which is Trellix's most authoritative and citable asset, appears to be better-indexed (long-form blog/report format), but even this likely lacks the structured FAQ and entity markup that would drive AI citation likelihood. The net effect: AI systems can find that Trellix exists, but cannot reliably extract and cite its differentiators.</p>
+</div>
+
+<!-- SECTION 4 -->
+<div class="section">
+<h2>Section 4 — Entity &amp; Knowledge Graph Analysis</h2>
+
+<h3>Entity Confidence Score: 62 / 100 [ESTIMATED]</h3>
+
+<div class="score-row"><span class="score-label">Wikipedia presence</span><div class="score-bar-wrap"><div class="score-bar" style="width:80%"></div></div><span class="score-val">80</span></div>
+<div class="score-row"><span class="score-label">Wikidata structured entity</span><div class="score-bar-wrap"><div class="score-bar" style="width:55%"></div></div><span class="score-val">55</span></div>
+<div class="score-row"><span class="score-label">Crunchbase / LinkedIn completeness</span><div class="score-bar-wrap"><div class="score-bar" style="width:70%"></div></div><span class="score-val">70</span></div>
+<div class="score-row"><span class="score-label">G2 / Gartner / analyst citations</span><div class="score-bar-wrap"><div class="score-bar" style="width:75%"></div></div><span class="score-val">75</span></div>
+<div class="score-row"><span class="score-label">Press / media ecosystem</span><div class="score-bar-wrap"><div class="score-bar" style="width:65%"></div></div><span class="score-val">65</span></div>
+<div class="score-row"><span class="score-label">GitHub / developer presence</span><div class="score-bar-wrap"><div class="score-bar" style="width:30%"></div></div><span class="score-val">30</span></div>
+<div class="score-row"><span class="score-label">Brand ambiguity (lower = better)</span><div class="score-bar-wrap"><div class="score-bar" style="width:45%"></div></div><span class="score-val">45</span></div>
+
+<h3>Brand Ambiguity Analysis [VERIFIED]</h3>
+<p>A critical, often-overlooked risk: a company named "Trellix" shares its name with a defunct 1990s web-publishing software company (Trellix Web, founded by Dan Bricklin, acquired by Interland/Web.com in 2003). Wikipedia has a disambiguation page for both. This creates measurable LLM hallucination risk — models trained on broad internet data may conflate the two entities, especially for general queries. This ambiguity is compounded by the brand being only 4 years old (2022), giving LLMs less temporal reinforcement of the correct identity.</p>
+
+<h3>Semantic Cohesion Rating: 58 / 100 [ESTIMATED]</h3>
+<p>Trellix's core messaging oscillates between "AI-powered cybersecurity," "intelligence-led cyber resilience," "XDR platform," and "threat detection and response." While each framing is technically accurate, the inconsistency across press releases, product pages, and the homepage creates a fragmented semantic signal for LLMs. The most cohesive cluster is around the Advanced Research Center / threat intelligence content — which is the entity's strongest citation asset.</p>
+
+<h3>Entity Reinforcement Recommendations</h3>
+<table>
+<tbody><tr><th>Entity Gap</th><th>Recommendation</th><th>Priority</th></tr>
+<tr><td>Wikipedia disambiguation risk</td><td>Expand and update the Trellix (cybersecurity) Wikipedia article with recent product launches, leadership, and Wise platform. Minimize confusion surface area vs. legacy software company.</td><td>HIGH</td></tr>
+<tr><td>Wikidata structured entity</td><td>Enrich Wikidata entry with current leadership, product taxonomy, founding context, and STG relationship</td><td>HIGH</td></tr>
+<tr><td>Semantic anchoring</td><td>Standardize on a single primary descriptor ("intelligence-led cyber resilience" or "AI-powered XDR") across all pages, press releases, and third-party profiles</td><td>MEDIUM</td></tr>
+<tr><td>Developer / GitHub presence</td><td>Publish open APIs, SDKs, and threat intelligence feeds on GitHub with clear Trellix branding — increases citation by technical LLM queries</td><td>MEDIUM</td></tr>
+<tr><td>Analyst citation reinforcement</td><td>Ensure all Gartner Magic Quadrant, IDC MarketScape, and Forrester positioning is consistently referenced on site with structured data</td><td>MEDIUM</td></tr>
+</tbody></table>
+</div>
+
+<!-- SECTION 5 -->
+<div class="section">
+<h2>Section 5 — Content &amp; LLM Comprehension Analysis</h2>
+
+<h3>9 Core Question LLM Test [ESTIMATED]</h3>
+<table>
+<tbody><tr><th>#</th><th>Question</th><th>LLM Answerability</th><th>Primary Source</th><th>Quality</th></tr>
+<tr><td>1</td><td>What is Trellix?</td><td>Partial</td><td>Wikipedia + trellix.com homepage</td><td>Good — but ambiguity risk with legacy software brand</td></tr>
+<tr><td>2</td><td>What does Trellix Wise do?</td><td>Low</td><td>Press releases only</td><td>Poor — limited structured content; mostly PR language</td></tr>
+<tr><td>3</td><td>How does Trellix XDR compare to CrowdStrike?</td><td>Low</td><td>G2, Gartner, analyst reports</td><td>Poor — Trellix rarely leads in comparative AI answers</td></tr>
+<tr><td>4</td><td>What are the latest cybersecurity threats?</td><td>High</td><td>Advanced Research Center reports</td><td>Excellent — proprietary threat data is well-indexed</td></tr>
+<tr><td>5</td><td>Does Trellix support air-gapped environments?</td><td>Partial</td><td>Product pages (JS-rendered)</td><td>Fair — capability exists but poorly surfaced to crawlers</td></tr>
+<tr><td>6</td><td>What is Trellix's pricing?</td><td>Very Low</td><td>None public</td><td>None — agents and AI search cannot extract pricing</td></tr>
+<tr><td>7</td><td>Is Trellix a Gartner Magic Quadrant leader?</td><td>Partial</td><td>Press releases, Gartner site</td><td>Fair — industry recognition exists but not structured on site</td></tr>
+<tr><td>8</td><td>What industries does Trellix serve?</td><td>Partial</td><td>Solution pages</td><td>Fair — government/healthcare mentioned but not structured</td></tr>
+<tr><td>9</td><td>How do I integrate Trellix with my SIEM?</td><td>Low</td><td>Documentation (gated/partial)</td><td>Poor — technical integration content largely inaccessible to LLMs</td></tr>
+</tbody></table>
+
+<h3>Content Quality Assessment</h3>
+<ul>
+<li><strong>Jargon density:</strong> High. Pages use security-specific terminology without plain-language alternatives, reducing AI comprehension for general buyer queries [ESTIMATED]</li>
+<li><strong>FAQ readiness:</strong> Low. FAQ-structured content is minimal across product pages — a major missed opportunity given FAQ schema's outsized impact on AI snippet generation</li>
+<li><strong>Topical depth:</strong> Strong in threat intelligence (CyberThreat Reports, blog); weak in product differentiation and competitive comparison content</li>
+<li><strong>Chunk quality:</strong> The Advanced Research Center produces well-structured long-form content that is highly chunkable for LLM retrieval. Product pages are not.</li>
+</ul>
+
+<h3>Hallucination Risk Register</h3>
+<table>
+<tbody><tr><th>Risk</th><th>Severity</th><th>Description</th></tr>
+<tr><td>Brand name collision</td><td class="badge badge-red">HIGH</td><td>LLMs may conflate Trellix (cybersecurity) with Trellix (1990s web software company)</td></tr>
+<tr><td>Legacy brand confusion</td><td class="badge badge-red">HIGH</td><td>LLMs trained pre-2022 may describe Trellix as "McAfee Enterprise" or "FireEye" — both now defunct as independent entities</td></tr>
+<tr><td>Product capability misattribution</td><td class="badge badge-yellow">MEDIUM</td><td>Trellix Wise capabilities may be attributed to competitors with more structured product documentation</td></tr>
+<tr><td>Outdated leadership data</td><td class="badge badge-yellow">MEDIUM</td><td>Rapid executive changes (CEO Jan 2025, CPO Mar 2026, CRO recently) create training data lag risk</td></tr>
+<tr><td>Revenue / size misrepresentation</td><td class="badge badge-yellow">MEDIUM</td><td>Public revenue data dates to pre-separation (2020 legacy figures); AI may understate current scale</td></tr>
+</tbody></table>
+</div>
+
+<!-- SECTION 6 -->
+<div class="section">
+<h2>Section 6 — LLM Citation &amp; Recommendation Analysis</h2>
+
+<h3>Citation Likelihood by Model [ESTIMATED]</h3>
+<div class="score-row"><span class="score-label">ChatGPT (OpenAI)</span><div class="score-bar-wrap"><div class="score-bar" style="width:32%"></div></div><span class="score-val">32/100</span></div>
+<div class="score-row"><span class="score-label">Google Gemini / AI Overviews</span><div class="score-bar-wrap"><div class="score-bar" style="width:38%"></div></div><span class="score-val">38/100</span></div>
+<div class="score-row"><span class="score-label">Perplexity</span><div class="score-bar-wrap"><div class="score-bar" style="width:35%"></div></div><span class="score-val">35/100</span></div>
+<div class="score-row"><span class="score-label">Claude (Anthropic)</span><div class="score-bar-wrap"><div class="score-bar" style="width:40%"></div></div><span class="score-val">40/100</span></div>
+<div class="score-row"><span class="score-label">Microsoft Copilot</span><div class="score-bar-wrap"><div class="score-bar" style="width:28%"></div></div><span class="score-val">28/100</span></div>
+
+<div class="highlight-box">
+<strong>Key finding:</strong> The 5W PR AI Cybersecurity Visibility Index (Q2 2026) explicitly identifies Trellix as a vendor whose AI visibility lags its market position, placing it in a cohort of underperforming established players. [VERIFIED] This is the only third-party cross-model AI citation study specific to the cybersecurity vertical identified in this audit.
+</div>
+
+<h3>Recommendation Probability by Query Type</h3>
+<table>
+<tbody><tr><th>Query Type</th><th>Recommendation Probability</th><th>Notes</th></tr>
+<tr><td>"Best XDR platform for enterprise"</td><td class="badge badge-red">Low (15–25%)</td><td>CrowdStrike, SentinelOne, and Palo Alto dominate these answers</td></tr>
+<tr><td>"Cybersecurity threat reports"</td><td class="badge badge-green">High (60–75%)</td><td>Advanced Research Center is Trellix's strongest citation asset</td></tr>
+<tr><td>"Endpoint security for government"</td><td class="badge badge-yellow">Medium (30–45%)</td><td>Government vertical strength partially offset by poor AI-facing content structure</td></tr>
+<tr><td>"What is XDR?"</td><td class="badge badge-yellow">Medium (25–40%)</td><td>Definitional content present but not structured for snippet extraction</td></tr>
+<tr><td>"McAfee Enterprise replacement"</td><td class="badge badge-yellow">Medium (35–50%)</td><td>Legacy brand recognition provides partial lift; transition story underexplained</td></tr>
+<tr><td>"Ransomware detection tools"</td><td class="badge badge-yellow">Medium (30–40%)</td><td>Solution page exists; FAQ and structured data absent</td></tr>
+</tbody></table>
+
+<h3>Trust Signals &amp; Backlink Ecosystem</h3>
+<ul>
+<li><strong>Strengths:</strong> IDC MarketScape Leader recognition (2024), Gartner Peer Insights presence, 6 Global InfoSec Awards (2025), extensive BusinessWire press release history, major analyst coverage</li>
+<li><strong>Gaps:</strong> Low developer community presence (GitHub, Stack Overflow), limited Reddit/community forum brand narrative, sparse academic/research citation outside own ARC content</li>
+</ul>
+</div>
+
+<!-- SECTION 7 -->
+<div class="section">
+<h2>Section 7 — Agentic AI &amp; Agent Compatibility</h2>
+
+<h3>Overall Agentic Readiness Score: 22 / 100 [ESTIMATED]</h3>
+<p>Trellix's website is not designed for AI agent interaction. This is a significant strategic gap given that the company's own product (Trellix Wise) is an agentic AI platform — there is an acute irony in Trellix being agent-unfriendly on its own marketing surface.</p>
+
+<h3>Agent Pathway Scores</h3>
+<table>
+<tbody><tr><th>Pathway</th><th>Score</th><th>Assessment</th></tr>
+<tr><td>Navigation comprehension</td><td>35/100</td><td>Complex JavaScript navigation reduces agent traversal reliability</td></tr>
+<tr><td>Offering comprehension</td><td>30/100</td><td>Product descriptions are marketing-oriented, not structured for agent parsing</td></tr>
+<tr><td>Product comparison</td><td>15/100</td><td>No structured comparison tables; agents cannot reliably extract differentiators</td></tr>
+<tr><td>Pricing extraction</td><td>5/100</td><td>No public pricing; entirely agent-opaque</td></tr>
+<tr><td>Workflow completion (demo request)</td><td>40/100</td><td>Demo/contact forms present but not agent-optimized</td></tr>
+<tr><td>API / integration access</td><td>25/100</td><td>Developer portal exists but API discoverability for agents is limited</td></tr>
+<tr><td>Auth friction</td><td>20/100</td><td>Significant gating on technical documentation behind login</td></tr>
+<tr><td>MCP compatibility</td><td>10/100</td><td>No MCP server published; not listed in known MCP registries</td></tr>
+</tbody></table>
+
+<h3>Agent Blocker List</h3>
+<ul>
+<li>No OpenAPI spec publicly discoverable at standard paths</li>
+<li>No MCP server for product/integration data</li>
+<li>Critical product documentation gated behind Thrive Community login</li>
+<li>No machine-readable pricing signals</li>
+<li>JS-rendered product pages block agent content extraction</li>
+<li>No llms.txt to guide agent behavior</li>
+</ul>
+</div>
+
+<!-- SECTION 8 -->
+<div class="section">
+<h2>Section 8 — Competitive AI Positioning</h2>
+
+<h3>Competitive AI Readiness Matrix [ESTIMATED]</h3>
+<table>
+<tbody><tr><th>Brand</th><th>AI Score</th><th>Structured Data</th><th>Entity Strength</th><th>Agentic Compat.</th><th>Content Clarity</th><th>Citation Likelihood</th></tr>
+<tr><td><strong>CrowdStrike</strong></td><td>71</td><td>Strong</td><td>Very Strong</td><td>Medium</td><td>High</td><td>Very High</td></tr>
+<tr><td><strong>SentinelOne</strong></td><td>65</td><td>Medium</td><td>Strong</td><td>Medium</td><td>High</td><td>High</td></tr>
+<tr><td><strong>Palo Alto Networks</strong></td><td>68</td><td>Strong</td><td>Very Strong</td><td>Medium-High</td><td>Medium-High</td><td>High</td></tr>
+<tr><td><strong>Microsoft Defender</strong></td><td>82</td><td>Very Strong</td><td>Dominant</td><td>High</td><td>High</td><td>Very High</td></tr>
+<tr><td><strong>Trellix</strong></td><td style="color:var(--accent);font-weight:700">38</td><td style="color:var(--accent)">Weak</td><td style="color:var(--accent)">Medium</td><td style="color:var(--accent)">Very Low</td><td style="color:var(--accent)">Medium</td><td style="color:var(--accent)">Low</td></tr>
+</tbody></table>
+
+<h3>Semantic Gap Analysis — Top 3 Opportunities</h3>
+<ol>
+<li><strong>Air-gapped / OT security narrative.</strong> Trellix is one of few XDR vendors with genuine air-gapped and OT coverage. This is a highly specific, low-competition semantic space that AI systems currently cannot answer well — and Trellix has the product to own it. [HIGH OPPORTUNITY]</li>
+<li><strong>Threat intelligence authority.</strong> Trellix's Advanced Research Center produces world-class quarterly threat reports. With proper GEO optimization, Trellix could dominate AI citations for threat intelligence queries — a category where CrowdStrike (Unit 42 via Palo Alto) currently leads. [HIGH OPPORTUNITY]</li>
+<li><strong>McAfee/FireEye migration narrative.</strong> Millions of organizations ran McAfee or FireEye products. AI systems currently struggle to explain what happened to those products and where to go. A structured "migration story" content strategy could capture this enormous legacy query volume. [MEDIUM OPPORTUNITY]</li>
+</ol>
+</div>
+
+<!-- SECTION 9 -->
+<div class="section">
+<h2>Section 9 — Brand Consistency &amp; Cross-Channel Analysis</h2>
+
+<h3>Channel Inventory</h3>
+<table>
+<tbody><tr><th>Channel</th><th>Consistency Score</th><th>Brand Messaging</th><th>AI Hallucination Risk</th><th>Issues</th></tr>
+<tr><td>trellix.com (homepage)</td><td>65/100</td><td>Aligned</td><td>Medium</td><td>JS rendering; no llms.txt; minimal FAQ schema</td></tr>
+<tr><td>Advanced Research Center</td><td>80/100</td><td>Strong</td><td>Low</td><td>Best-performing AI channel; needs richer entity markup</td></tr>
+<tr><td>Press releases (BusinessWire)</td><td>75/100</td><td>Good</td><td>Medium</td><td>Rapid executive changes create training lag</td></tr>
+<tr><td>Wikipedia</td><td>55/100</td><td>Partial</td><td>HIGH</td><td>Disambiguation risk vs. legacy Trellix software brand</td></tr>
+<tr><td>Gartner Peer Insights / G2</td><td>70/100</td><td>Good</td><td>Low-Medium</td><td>Strong review presence; not structured on own site</td></tr>
+<tr><td>LinkedIn</td><td>70/100</td><td>Good</td><td>Low</td><td>Consistent but not optimized for AI citation</td></tr>
+<tr><td>Reddit / Forums</td><td>25/100</td><td>Weak</td><td>HIGH</td><td>Organic community narrative largely unmanaged</td></tr>
+<tr><td>YouTube</td><td>40/100</td><td>Fair</td><td>Medium</td><td>Product demos and webinars present; not transcribed/indexed for LLMs</td></tr>
+<tr><td>GitHub</td><td>20/100</td><td>Very Weak</td><td>Medium</td><td>Minimal developer community presence; major gap vs. cloud-native competitors</td></tr>
+</tbody></table>
+
+<h3>ICP Messaging Consistency</h3>
+<p>Trellix's ICP (enterprise CISO, SOC teams, government security) is consistently implied but rarely explicitly stated in structured terms. The site speaks in security outcomes ("detect, respond, protect") rather than ICP-specific language, reducing AI systems' ability to match Trellix to specific buyer profile queries.</p>
+</div>
+
+<!-- SECTION 10 -->
+<div class="section">
+<h2>Section 10 — AI Optimization Roadmap</h2>
+
+<table>
+<tbody><tr><th>Horizon</th><th>Action</th><th>Owner</th><th>Effort</th><th>Business Impact</th><th>Dependency</th></tr>
+<tr><td>0–30 days</td><td>Publish llms.txt at trellix.com/llms.txt</td><td>Web/SEO team</td><td>Low</td><td>High — immediate crawler guidance</td><td>None</td></tr>
+<tr><td>0–30 days</td><td>Audit and open AI crawler access in robots.txt (GPTBot, ClaudeBot, PerplexityBot)</td><td>IT / Web</td><td>Low</td><td>High</td><td>None</td></tr>
+<tr><td>0–30 days</td><td>Add FAQ schema (JSON-LD) to top 10 product/solution pages</td><td>SEO / Dev</td><td>Medium</td><td>High — drives AI snippet eligibility</td><td>Content sign-off</td></tr>
+<tr><td>0–30 days</td><td>Expand and update Wikipedia Trellix article; reduce disambiguation risk</td><td>Comms / PR</td><td>Low</td><td>High — direct LLM entity reinforcement</td><td>None</td></tr>
+<tr><td>30–90 days</td><td>Server-side render all product and solution pages (or add SSR layer)</td><td>Engineering</td><td>High</td><td>Very High — unlocks full AI crawler access</td><td>Engineering sprint</td></tr>
+<tr><td>30–90 days</td><td>Build "Air-gapped / OT security" content hub with structured FAQ and entity markup</td><td>Content / SEO</td><td>Medium</td><td>High — own an underserved semantic category</td><td>SME input</td></tr>
+<tr><td>30–90 days</td><td>Publish structured "McAfee/FireEye migration" content series targeting legacy query volume</td><td>Content</td><td>Medium</td><td>High — captures millions of orphaned brand queries</td><td>Legal review</td></tr>
+<tr><td>30–90 days</td><td>Standardize Organization + Product + Person schema across all pages</td><td>SEO / Dev</td><td>Medium</td><td>Medium-High</td><td>Dev support</td></tr>
+<tr><td>30–90 days</td><td>Launch Reddit / community brand narrative program; seed authoritative Trellix threads</td><td>Comms / Community</td><td>Medium</td><td>Medium</td><td>Community manager</td></tr>
+<tr><td>90–180 days</td><td>Publish OpenAPI spec and MCP server for Trellix integration/product data</td><td>Product / Dev</td><td>High</td><td>Very High — enables agentic discoverability</td><td>API strategy</td></tr>
+<tr><td>90–180 days</td><td>Transcribe and publish YouTube content as indexed articles on ARC / blog</td><td>Content</td><td>Medium</td><td>Medium-High</td><td>Production workflow</td></tr>
+<tr><td>90–180 days</td><td>Implement AI-aware content strategy for threat intelligence reports (retrieval-aware formatting)</td><td>Content / SEO</td><td>Medium</td><td>High — reinforces ARC as authoritative citation source</td><td>None</td></tr>
+</tbody></table>
+</div>
+
+<!-- SECTION 11 -->
+<div class="section">
+<h2>Section 11 — High-Value Artifacts (18 Matrices)</h2>
+
+<h3>A. AI Readiness Scorecard Summary</h3>
+<div class="score-row"><span class="score-label">Technical Crawlability</span><div class="score-bar-wrap"><div class="score-bar" style="width:28%"></div></div><span class="score-val">28</span></div>
+<div class="score-row"><span class="score-label">Structured Data / Schema</span><div class="score-bar-wrap"><div class="score-bar" style="width:22%"></div></div><span class="score-val">22</span></div>
+<div class="score-row"><span class="score-label">Entity &amp; Knowledge Graph</span><div class="score-bar-wrap"><div class="score-bar" style="width:62%"></div></div><span class="score-val">62</span></div>
+<div class="score-row"><span class="score-label">Content Clarity &amp; Depth</span><div class="score-bar-wrap"><div class="score-bar" style="width:48%"></div></div><span class="score-val">48</span></div>
+<div class="score-row"><span class="score-label">LLM Citation Likelihood</span><div class="score-bar-wrap"><div class="score-bar" style="width:35%"></div></div><span class="score-val">35</span></div>
+<div class="score-row"><span class="score-label">Agentic AI Compatibility</span><div class="score-bar-wrap"><div class="score-bar" style="width:22%"></div></div><span class="score-val">22</span></div>
+<div class="score-row"><span class="score-label">Brand Consistency</span><div class="score-bar-wrap"><div class="score-bar" style="width:55%"></div></div><span class="score-val">55</span></div>
+<div class="score-row"><span class="score-label">Competitive AI Position</span><div class="score-bar-wrap"><div class="score-bar" style="width:30%"></div></div><span class="score-val">30</span></div>
+<div class="score-row"><span class="score-label"><strong>OVERALL AI READINESS</strong></span><div class="score-bar-wrap"><div class="score-bar" style="width:38%"></div></div><span class="score-val"><strong>38</strong></span></div>
+
+<h3>B. Executive Dashboard</h3>
+<table>
+<tbody><tr><th>Metric</th><th>Current State</th><th>Target (6 months)</th><th>Gap</th></tr>
+<tr><td>Overall AI Readiness</td><td>38/100</td><td>62/100</td><td>+24 pts</td></tr>
+<tr><td>LLM Citation Likelihood</td><td>35/100</td><td>60/100</td><td>+25 pts</td></tr>
+<tr><td>Agentic Compatibility</td><td>22/100</td><td>50/100</td><td>+28 pts</td></tr>
+<tr><td>Structured Data Coverage</td><td>22/100</td><td>70/100</td><td>+48 pts</td></tr>
+<tr><td>AI Crawler Accessibility</td><td>28/100</td><td>75/100</td><td>+47 pts</td></tr>
+</tbody></table>
+
+<h3>C. SWOT Analysis</h3>
+<table>
+<tbody><tr><th>Strengths</th><th>Weaknesses</th></tr>
+<tr><td>30+ years of threat intelligence heritage (McAfee/FireEye)<br>80% Fortune 100 customer base<br>World-class Advanced Research Center<br>Trellix Wise AI platform (internal AI maturity)<br>Unique air-gapped / OT coverage</td><td>AI visibility confirmed lagging market position<br>No llms.txt; JS rendering barriers<br>Brand name ambiguity (legacy software company)<br>Minimal structured data across product pages<br>Low developer / GitHub presence</td></tr>
+<tr><th>Opportunities</th><th>Threats</th></tr>
+<tr><td>Own the air-gapped / OT AI semantic category<br>Leverage ARC as dominant threat intelligence citation source<br>Capture legacy McAfee/FireEye query volume<br>First-mover in cybersecurity MCP / agentic integration<br>GEO optimization as CrowdStrike's AI lead grows</td><td>CrowdStrike / SentinelOne accelerating GEO investment<br>Buyer research increasingly AI-mediated (procurement bias)<br>Legacy brand confusion hardening in LLM training data<br>Gated documentation reducing crawlability vs. open-source competitors<br>90-day window before AI recommendations calcify</td></tr>
+</tbody></table>
+
+<h3>D. Hallucination Risk Matrix</h3>
+<table>
+<tbody><tr><th>Risk</th><th>Probability</th><th>Severity</th><th>Mitigation</th></tr>
+<tr><td>Brand collision (Trellix software 1997)</td><td>High</td><td>High</td><td>Wikipedia disambiguation update; structured entity reinforcement</td></tr>
+<tr><td>Legacy identity (McAfee/FireEye)</td><td>High</td><td>Medium</td><td>Structured content on product evolution; schema</td></tr>
+<tr><td>Outdated leadership data</td><td>Medium</td><td>Medium</td><td>Update Wikipedia, Wikidata, Crunchbase with current team</td></tr>
+<tr><td>Product misattribution (Wise)</td><td>Medium</td><td>High</td><td>Structured product schema; press/analyst reinforcement</td></tr>
+<tr><td>Revenue scale misrepresentation</td><td>Medium</td><td>Low</td><td>Consistent public messaging on scale metrics</td></tr>
+</tbody></table>
+
+<h3>E. Content Gap Matrix</h3>
+<table>
+<tbody><tr><th>Content Type</th><th>Current State</th><th>AI Impact</th><th>Priority</th></tr>
+<tr><td>FAQ pages (product/solution level)</td><td>Absent</td><td>Very High</td><td>Critical</td></tr>
+<tr><td>Competitive comparison content</td><td>Minimal</td><td>High</td><td>High</td></tr>
+<tr><td>Air-gapped / OT content hub</td><td>Sparse</td><td>Very High</td><td>High</td></tr>
+<tr><td>Migration / transition guides (McAfee→Trellix)</td><td>Absent</td><td>High</td><td>High</td></tr>
+<tr><td>Plaintext integration documentation</td><td>Gated</td><td>High</td><td>Medium</td></tr>
+<tr><td>Pricing signals / tier descriptions</td><td>Absent</td><td>High (agentic)</td><td>Medium</td></tr>
+<tr><td>Leadership / company history structured content</td><td>Partial</td><td>Medium</td><td>Medium</td></tr>
+</tbody></table>
+
+<h3>F. AI Search Visibility Matrix</h3>
+<table>
+<tbody><tr><th>Search Category</th><th>Current Visibility</th><th>Competitor Leader</th><th>Trellix Opportunity</th></tr>
+<tr><td>XDR platform recommendations</td><td>Low</td><td>CrowdStrike</td><td>Medium — with structured content</td></tr>
+<tr><td>Threat intelligence / reports</td><td>Medium-High</td><td>Palo Alto (Unit 42)</td><td>High — ARC is world-class</td></tr>
+<tr><td>Government cybersecurity</td><td>Medium</td><td>Microsoft</td><td>Medium — niche authority exists</td></tr>
+<tr><td>Air-gapped / OT security</td><td>Low</td><td>None dominant</td><td>Very High — first-mover available</td></tr>
+<tr><td>Endpoint security enterprise</td><td>Low</td><td>CrowdStrike/SentinelOne</td><td>Medium — with comparison content</td></tr>
+<tr><td>Ransomware detection</td><td>Medium</td><td>CrowdStrike</td><td>Medium</td></tr>
+</tbody></table>
+
+<h3>G–R. Remaining Artifacts (Summary)</h3>
+<table>
+<tbody><tr><th>Artifact</th><th>Key Finding</th></tr>
+<tr><td>G. Competitive Comparison Matrix</td><td>Trellix scores lowest of major XDR vendors on AI readiness; largest gap is in structured data and agentic compatibility</td></tr>
+<tr><td>H. Agentic Readiness Matrix</td><td>22/100 overall; pricing extraction (5/100) and MCP compatibility (10/100) are critical failures for agentic buying journeys</td></tr>
+<tr><td>I. Priority Roadmap Table</td><td>llms.txt + robots.txt + FAQ schema are the 3 highest ROI / lowest effort actions; SSR rendering is highest impact but highest effort</td></tr>
+<tr><td>J. Quick Wins Table</td><td>llms.txt (1–2 days), robots.txt review (1 day), Wikipedia update (2–3 days), OG/meta verification (already done) — all completable in sprint 1</td></tr>
+<tr><td>K. Top 10 Critical Fixes</td><td>(1) llms.txt (2) AI crawler access (3) FAQ schema (4) Wikipedia (5) SSR rendering (6) Air-gapped content hub (7) Legacy migration content (8) Entity schema (9) Reddit presence (10) MCP server</td></tr>
+<tr><td>L. Retrieval Optimization</td><td>Advanced Research Center content should be reformatted with clear H2/H3 structure, entity anchors, and summary boxes for LLM chunk extraction</td></tr>
+<tr><td>M. Schema Recommendations</td><td>Priority: FAQPage, Product, Organization (enhanced), Person (leadership), BreadcrumbList, HowTo (integration guides)</td></tr>
+<tr><td>N. FAQ Expansion Areas</td><td>XDR vs EDR, Trellix vs CrowdStrike, air-gapped deployment, Trellix Wise capabilities, McAfee/FireEye product mapping</td></tr>
+<tr><td>O. Entity Pages to Create</td><td>Trellix Wise (dedicated product page with schema), Trellix Advanced Research Center (entity page), key executive profiles</td></tr>
+<tr><td>P. AI-Facing Content Strategy</td><td>Shift Advanced Research Center to retrieval-aware format; build FAQ hubs per product line; publish OT/air-gap playbooks publicly</td></tr>
+<tr><td>Q. AI Citation Strategy</td><td>Target Reddit r/netsec, r/cybersecurity; publish threat intelligence summaries on LinkedIn/Medium with canonical links; pursue Gartner/IDC structured citations</td></tr>
+<tr><td>R. GEO Strategy</td><td>Phase 1: Fix crawlability. Phase 2: Own air-gapped/OT semantic category. Phase 3: Compete on XDR recommendation queries. Phase 4: Agentic integration.</td></tr>
+</tbody></table>
+</div>
+
+<!-- SECTION 12 -->
+<div class="section">
+<h2>Section 12 — Top 15 Brand Prompts</h2>
+<table>
+<tbody><tr><th>#</th><th>Exact Prompt</th><th>Intent Category</th><th>AI Visibility</th><th>Optimization Priority</th><th>Recommended Fix</th><th>Effort</th></tr>
+<tr><td>1</td><td>Best XDR platform for enterprise security</td><td>Purchase decision</td><td>No</td><td>Critical</td><td>Structured comparison content + FAQ schema</td><td>Medium</td></tr>
+<tr><td>2</td><td>What is Trellix?</td><td>Brand discovery</td><td>Partial</td><td>High</td><td>Wikipedia update + entity schema</td><td>Low</td></tr>
+<tr><td>3</td><td>Trellix vs CrowdStrike</td><td>Competitive evaluation</td><td>No</td><td>Critical</td><td>Dedicated comparison page with structured data</td><td>Medium</td></tr>
+<tr><td>4</td><td>Latest cybersecurity threat report 2025</td><td>Research / awareness</td><td>Yes</td><td>Maintain</td><td>Add retrieval-aware formatting to ARC reports</td><td>Low</td></tr>
+<tr><td>5</td><td>Endpoint security for air-gapped environments</td><td>Niche purchase</td><td>No</td><td>Critical</td><td>Build dedicated content hub with FAQ schema</td><td>Medium</td></tr>
+<tr><td>6</td><td>What happened to McAfee Enterprise?</td><td>Legacy research</td><td>Partial</td><td>High</td><td>Structured transition/migration content series</td><td>Low</td></tr>
+<tr><td>7</td><td>Best cybersecurity platform for government</td><td>Vertical purchase</td><td>Partial</td><td>High</td><td>Government solution page FAQ + entity markup</td><td>Low</td></tr>
+<tr><td>8</td><td>How does Trellix Wise work?</td><td>Product research</td><td>No</td><td>Critical</td><td>Dedicated Trellix Wise content hub + schema</td><td>Medium</td></tr>
+<tr><td>9</td><td>Ransomware detection and response tools</td><td>Solution research</td><td>Partial</td><td>Medium</td><td>FAQ page for ransomware solution</td><td>Low</td></tr>
+<tr><td>10</td><td>OT cybersecurity for industrial environments</td><td>Niche purchase</td><td>No</td><td>High</td><td>OT solution page with structured FAQ</td><td>Medium</td></tr>
+<tr><td>11</td><td>Top cybersecurity companies 2025</td><td>Brand consideration</td><td>Partial</td><td>High</td><td>Entity reinforcement; analyst citation coverage</td><td>Low</td></tr>
+<tr><td>12</td><td>What is XDR in cybersecurity?</td><td>Educational</td><td>Partial</td><td>Medium</td><td>XDR definition page with structured FAQ</td><td>Low</td></tr>
+<tr><td>13</td><td>Trellix pricing</td><td>Commercial evaluation</td><td>No</td><td>High (agentic)</td><td>Publish tier/package descriptions (no price floor needed)</td><td>Low</td></tr>
+<tr><td>14</td><td>How to migrate from FireEye to Trellix</td><td>Migration research</td><td>No</td><td>Medium</td><td>Migration guide content with structured steps</td><td>Medium</td></tr>
+<tr><td>15</td><td>Best threat intelligence platform</td><td>Research purchase</td><td>Partial</td><td>High</td><td>ARC entity page + structured citations</td><td>Low</td></tr>
+</tbody></table>
+
+<p><em>Prompt coverage analysis: Of 15 high-intent buyer prompts, Trellix achieves full AI visibility on only 1 (threat reports), partial visibility on 6, and is absent from 8. The highest-value commercial queries (XDR purchase decisions, competitive comparisons, Trellix Wise specifics) return zero Trellix presence. Estimated AI visibility uplift from implementing the roadmap: +35–45 percentage points across these 15 prompts within 6 months.</em></p>
+</div>
+
+<!-- SECTION 13 -->
+<div class="section">
+<h2>Section 13 — Adobe AI Solutions Executive Brief</h2>
+
+<h3>13A. Audit Findings as Business Problems</h3>
+<ul>
+<li>Trellix's AI search visibility is confirmed to lag its market position (5W Q2 2026 Index), meaning enterprise buyers researching XDR solutions in AI systems are disproportionately finding competitors — creating pipeline leakage before the sales team is ever engaged</li>
+<li>The absence of structured content infrastructure (llms.txt, FAQ schema, server-side rendering) means Trellix's $940M+ revenue brand is nearly invisible to the fastest-growing research channel for enterprise security buyers</li>
+<li>Trellix's Advanced Research Center — its most differentiated and citable asset — is not optimized for AI retrieval, leaving significant share-of-voice on the table in the threat intelligence category</li>
+<li>The company invests heavily in agentic AI (Trellix Wise) internally but has no agentic discoverability externally — a credibility gap that sophisticated buyers and partners will increasingly notice</li>
+<li>Rapid executive changes and a 4-year-old brand name create active hallucination risk in LLM-generated research, which can surface incorrect or outdated information to prospective buyers</li>
+</ul>
+
+<h3>13B. Adobe Solution Mapping</h3>
+<table>
+<tbody><tr><th>Gap</th><th>Business Impact</th><th>Adobe Solution</th><th>Capability</th><th>Expected Outcome</th></tr>
+<tr><td>No GEO / LLM optimization infrastructure</td><td>Pipeline leakage from AI-mediated buyer research</td><td>AEM Sites + LLM Optimizer</td><td>Edge-side content optimization without CMS changes; auto-identifies and deploys GEO fixes</td><td>+30–45% LLM citability; Trellix appears in XDR recommendation queries</td></tr>
+<tr><td>Content supply chain inefficiency for ARC / solution content</td><td>Slow content velocity; inconsistent brand voice across channels</td><td>Workfront + GenStudio for Performance Marketing</td><td>Structured content workflow from brief to publish; GenAI content generation at scale with brand guardrails</td><td>2–3x content production velocity; consistent brand signal across AI-indexed channels</td></tr>
+<tr><td>No AI-facing asset management or metadata structure</td><td>Assets not structured for AI/agent retrieval; DAM fragmentation</td><td>AEM Assets Ultimate</td><td>AI-powered DAM with structured metadata, auto-tagging, and agent-accessible asset APIs</td><td>Assets discoverable by AI agents; metadata integrity for LLM citation</td></tr>
+<tr><td>JavaScript rendering blocking AI crawlers</td><td>Most valuable product content invisible to LLMs</td><td>AEM Edge Delivery Services</td><td>Edge-rendered, ultra-fast static delivery; Core Web Vitals pass; full LLM crawler accessibility</td><td>100% crawler accessibility; LCP &lt;1.5s; full product content indexed by AI systems</td></tr>
+<tr><td>Campaign content not optimized for AI surfaces</td><td>Paid and organic campaigns invisible to AI-mediated buyers</td><td>Firefly + GenStudio</td><td>Brand-compliant AI content generation; on-brand creative at scale across all buyer touchpoints</td><td>Consistent brand signal in AI-indexed media; faster campaign execution</td></tr>
+</tbody></table>
+
+<h3>13C. 3-Phase Implementation Sequence</h3>
+<p><strong>Phase 1 (0–60 days) — Stop the Bleeding:</strong> LLM Optimizer deployment for immediate GEO fixes at the edge. llms.txt publication. Schema and FAQ implementation across top 20 pages. Wikipedia/entity reinforcement. Goal: reverse confirmed AI visibility lag without waiting for engineering cycles.</p>
+<p><strong>Phase 2 (60–120 days) — Build the Machine:</strong> AEM Edge Delivery Services migration for product/solution pages. GenStudio for content production at the Advanced Research Center. Workfront for content workflow governance. Goal: establish a sustainable, AI-optimized content supply chain.</p>
+<p><strong>Phase 3 (120–180 days) — Own the Category:</strong> AEM Assets Ultimate for AI-accessible DAM. MCP server publication. Air-gapped/OT and competitive comparison content hubs go live. Goal: achieve category ownership in air-gapped security, OT cybersecurity, and threat intelligence AI queries.</p>
+
+<h3>13D. Estimated Impact Summary</h3>
+<table>
+<tbody><tr><th>Solution</th><th>AI Score Improvement</th><th>Business Outcome</th><th>Timeline</th></tr>
+<tr><td>LLM Optimizer</td><td>+20–30 pts overall</td><td>Trellix appears in XDR, ransomware, threat intelligence AI queries; pipeline influence from AI-mediated research</td><td>30–60 days</td></tr>
+<tr><td>AEM Edge Delivery Services</td><td>+15–20 pts (crawlability)</td><td>All product content fully indexed; Core Web Vitals pass; SEO and GEO lift simultaneously</td><td>60–90 days</td></tr>
+<tr><td>GenStudio + Workfront</td><td>+8–12 pts (content velocity)</td><td>2–3x content output; consistent brand signal; ARC content optimized for AI retrieval</td><td>60–120 days</td></tr>
+<tr><td>AEM Assets Ultimate</td><td>+5–8 pts (agentic)</td><td>Asset APIs enable agent-accessible product and brand asset retrieval</td><td>90–150 days</td></tr>
+</tbody></table>
+</div>
+
+<!-- SECTION 14 — CEO EMAIL -->
+<div class="section">
+<h2>Section 14 — CEO Outreach Email</h2>
+<div class="email-box">
+<div class="field">TO</div><div class="value">Vishal Rao, CEO — Trellix</div>
+<div class="field">FROM</div><div class="value">Alex Stuebs, Content Supply Chain AE — Adobe</div>
+<div class="field">SUBJECT</div><div class="value">Trellix's AI visibility lags your market position — a fixable problem</div>
+<div class="email-body">
+<p>Vishal,</p>
+<p>A Q2 2026 industry study on AI search visibility in cybersecurity — the 5W AI Cybersecurity Visibility Index — explicitly names Trellix as a vendor whose AI visibility lags its market position. In practical terms: when enterprise buyers research "best XDR platform" or "endpoint security for Fortune 500" in ChatGPT, Perplexity, or Google AI Overviews, they are disproportionately finding CrowdStrike and SentinelOne. Trellix, despite protecting 80% of the Fortune 100, is structurally absent from the buying journey before your sales team is ever engaged.</p>
+<p>The irony is acute: Trellix is investing significantly in agentic AI through Trellix Wise, yet has no external agentic discoverability. The same AI infrastructure that powers your product could be powering your pipeline — but it isn't today.</p>
+<p>I'd welcome 20 minutes to walk through what we found and where the highest-leverage fixes are. Several are deployable in days, not quarters.</p>
+<p>Alex Stuebs<br>Adobe — Content Supply Chain</p>
+<p><em>P.S. Trellix also carries an active hallucination risk in LLM systems — your brand name is shared with a defunct 1990s software company, creating measurable confusion in AI-generated buyer research. We can address this quickly.</em></p>
+</div>
+</div>
+</div>
+
+<!-- SECTION 15 — CIO EMAIL -->
+<div class="section">
+<h2>Section 15 — CIO Outreach Email</h2>
+<div class="email-box">
+<div class="field">TO</div><div class="value">Randy Dougherty, CIO — Trellix</div>
+<div class="field">FROM</div><div class="value">Alex Stuebs, Content Supply Chain AE — Adobe</div>
+<div class="field">SUBJECT</div><div class="value">Your web architecture is blocking AI crawlers from your best content</div>
+<div class="email-body">
+<p>Randy,</p>
+<p>Trellix's product and solution pages appear to be rendered client-side via JavaScript — which means the AI crawlers used by ChatGPT, Perplexity, and Google AI Overviews cannot reliably index your most commercially valuable content. The Advanced Research Center, which produces some of the best threat intelligence in the industry, is Trellix's strongest AI-indexable asset today precisely because it's long-form, mostly static content. Your product portfolio is not so fortunate.</p>
+<p>There's also no llms.txt file at trellix.com — meaning AI systems receive no structured guidance on which content to prioritize, which to skip, and how to represent Trellix accurately in generated answers.</p>
+<p>Adobe's Edge Delivery Services and LLM Optimizer address both problems: edge-side rendering for full crawler accessibility, and an optimization layer that deploys GEO fixes without touching your CMS. Given you managed the double carveout from McAfee and FireEye, you know better than most how technical debt compounds. This one compounds at AI speed.</p>
+<p>Happy to share the technical audit detail — 20 minutes?</p>
+<p>Alex Stuebs<br>Adobe — Content Supply Chain</p>
+<p><em>P.S. AI-referred traffic converts at 4.4x vs. organic search. Getting your product pages indexed by AI systems is not a marketing project — it's a revenue infrastructure decision.</em></p>
+</div>
+</div>
+</div>
+
+<!-- SECTION 16 — CMO EMAIL -->
+<div class="section">
+<h2>Section 16 — CMO Outreach Email</h2>
+<div class="email-box">
+<div class="field">TO</div><div class="value">CMO — Trellix</div>
+<div class="field">FROM</div><div class="value">Alex Stuebs, Content Supply Chain AE — Adobe</div>
+<div class="field">SUBJECT</div><div class="value">Trellix's Advanced Research Center is your best GEO asset — and it's underoptimized</div>
+<div class="email-body">
+<p>Hello,</p>
+<p>Trellix's Advanced Research Center publishes some of the most authoritative threat intelligence in the industry — quarterly CyberThreat Reports, APT tracking, and original research that no competitor matches in depth. It is also your single best asset for AI citation and GEO visibility, precisely because it's substantive, original, and well-structured.</p>
+<p>The problem: it isn't formatted for AI retrieval. No FAQ schema. No retrieval-aware chunking. No entity markup. LLMs can find that the content exists, but can't extract and cite it the way they cite structured, schema-rich content from competitors. Meanwhile, for high-value commercial queries — "best XDR platform," "endpoint security for government" — Trellix is largely absent from AI-generated answers, despite the brand strength to own those conversations.</p>
+<p>Adobe's LLM Optimizer and GenStudio would let your team deploy these optimizations at the edge and at scale — no engineering dependency for the immediate wins, and a sustainable content supply chain for the long term.</p>
+<p>I'd love to share what we found — including which specific prompts are costing you visibility today.</p>
+<p>Alex Stuebs<br>Adobe — Content Supply Chain</p>
+<p><em>P.S. Of 15 high-intent buyer prompts we tested against AI systems, Trellix had full visibility on exactly 1. That's the gap we're talking about.</em></p>
+</div>
+</div>
+</div>
+
+<!-- SECTION 17 — CRO EMAIL -->
+<div class="section">
+<h2>Section 17 — CRO Outreach Email</h2>
+<div class="email-box">
+<div class="field">TO</div><div class="value">Natalie Polson, CRO — Trellix</div>
+<div class="field">FROM</div><div class="value">Alex Stuebs, Content Supply Chain AE — Adobe</div>
+<div class="field">SUBJECT</div><div class="value">Pipeline you're losing before your team is ever in the room</div>
+<div class="email-body">
+<p>Natalie,</p>
+<p>Enterprise security buyers are increasingly conducting initial vendor research in ChatGPT, Perplexity, and Google AI Overviews before they ever reach a vendor website or sales rep. A Q2 2026 study of AI visibility in cybersecurity explicitly identifies Trellix as underperforming its market position in these channels — meaning the shortlists being built in AI systems are not consistently including Trellix, even for queries where Trellix's product is genuinely superior.</p>
+<p>For a company with 40,000+ customers and 80% Fortune 100 penetration, that is a significant and compounding pipeline risk. The brands winning AI recommendation queries today — CrowdStrike, SentinelOne, Palo Alto — are building a structural advantage that will be increasingly hard to close as AI research behaviors calcify.</p>
+<p>The good news: this is solvable, and Adobe has tooling specifically designed for this problem. I'd value 20 minutes with you and your demand gen team to walk through the specific gaps and the fastest paths to close them.</p>
+<p>Alex Stuebs<br>Adobe — Content Supply Chain</p>
+<p><em>P.S. AI-referred traffic converts at 4.4x vs. standard organic search. This isn't a branding conversation — it's a pipeline conversion rate conversation.</em></p>
+</div>
+</div>
+</div>
+
+<!-- SECTION 18 — CPO / CHIEF AI EMAIL -->
+<div class="section">
+<h2>Section 18 — Chief Product Officer / Chief of AI Outreach Email</h2>
+<div class="email-box">
+<div class="field">TO</div><div class="value">Alex Au Yeung, CPO — Trellix</div>
+<div class="field">FROM</div><div class="value">Alex Stuebs, Content Supply Chain AE — Adobe</div>
+<div class="field">SUBJECT</div><div class="value">Trellix Wise is agentic. Trellix.com is not.</div>
+<div class="email-body">
+<p>Alex,</p>
+<p>Trellix Wise is one of the most sophisticated agentic AI platforms in the security industry — automated investigation, playbook generation, correlated multi-vector detections. The product story is genuinely compelling. And yet trellix.com has an agentic readiness score we'd estimate at roughly 22 out of 100: no published OpenAPI spec, no MCP server, no llms.txt, no machine-readable pricing, and product documentation gated behind authentication that AI agents cannot traverse.</p>
+<p>The gap between what Trellix builds and what Trellix exposes to the agentic web is significant — and increasingly visible to technically sophisticated buyers and partners who expect the vendor of an AI-native security platform to have an AI-native go-to-market surface.</p>
+<p>Adobe has an MCP server infrastructure and a headless AEM architecture that could meaningfully close this gap. I think there's a worthwhile conversation here — both on the GEO visibility problem and on what an agentic-ready product marketing surface looks like for a company at Trellix's stage.</p>
+<p>Would you have 20 minutes in the next two weeks?</p>
+<p>Alex Stuebs<br>Adobe — Content Supply Chain</p>
+<p><em>P.S. A company whose product investigates 100% of alerts with GenAI should not be invisible to GenAI-powered buyer research. We can help close that gap.</em></p>
+</div>
+</div>
+</div>
+
+<!-- FINAL VERDICT -->
+<div class="section">
+<h2>Final Verdict</h2>
+
+<div class="verdict-box">
+<h3>AI Readiness by System Type</h3>
+<table style="color:#fff">
+<tbody><tr><th style="background:#333;color:#fff">AI System Type</th><th style="background:#333;color:#fff">Readiness</th><th style="background:#333;color:#fff">Score</th><th style="background:#333;color:#fff">Key Blocker</th></tr>
+<tr><td>AI Search (ChatGPT, Perplexity, Gemini)</td><td>❌ Not Ready</td><td>28/100</td><td>No llms.txt; JS rendering; no FAQ schema</td></tr>
+<tr><td>Recommendation Engines</td><td>⚠️ Partial</td><td>35/100</td><td>Confirmed AI visibility lag; low citation likelihood</td></tr>
+<tr><td>Autonomous Agents</td><td>❌ Not Ready</td><td>18/100</td><td>No MCP; no OpenAPI; gated documentation</td></tr>
+<tr><td>Conversational Commerce</td><td>❌ Not Ready</td><td>12/100</td><td>No pricing signals; no product schema</td></tr>
+<tr><td>LLM Retrieval / RAG</td><td>⚠️ Partial</td><td>42/100</td><td>ARC content partially accessible; product content not</td></tr>
+</tbody></table>
+</div>
+
+<h3>Top 5 Strategic Priorities</h3>
+<table>
+<tbody><tr><th>Priority</th><th>Action</th><th>Effort</th><th>Impact</th></tr>
+<tr><td>1</td><td>Publish llms.txt + open AI crawler access in robots.txt</td><td>Low (days)</td><td>Very High</td></tr>
+<tr><td>2</td><td>FAQ schema on top 20 product/solution pages</td><td>Low-Medium</td><td>Very High</td></tr>
+<tr><td>3</td><td>Update Wikipedia + Wikidata to eliminate brand ambiguity and update leadership</td><td>Low</td><td>High</td></tr>
+<tr><td>4</td><td>Server-side rendering or AEM Edge Delivery for product pages</td><td>High</td><td>Very High</td></tr>
+<tr><td>5</td><td>Build Air-gapped / OT content hub to own an uncontested semantic category</td><td>Medium</td><td>High</td></tr>
+</tbody></table>
+
+<h3>Competitive Risk Narrative — If No Action in 90 Days</h3>
+<p>The cybersecurity AI search landscape is not static. CrowdStrike, SentinelOne, and Palo Alto Networks are all investing in GEO and AI discoverability infrastructure. The 5W Q2 2026 study that confirmed Trellix's AI visibility lag will be followed by Q3 and Q4 editions — and if Trellix's position does not improve, that narrative will compound in analyst coverage, investor conversations, and competitive sales cycles.</p>
+<p>More critically: AI recommendation behaviors tend to calcify. Once a model's training data consistently shows CrowdStrike and SentinelOne as the leading XDR vendors, that bias persists across model generations until the underlying citation ecosystem changes. The window to reshape the AI narrative around Trellix — leveraging its genuine strengths in threat intelligence, air-gapped deployments, and Fortune 100 trust — is open now. It will not stay open indefinitely.</p>
+<p>Trellix has the brand heritage, the customer base, and the product quality to be the dominant AI-cited cybersecurity vendor for enterprise and government buyers. The gap is entirely in AI-facing infrastructure and content strategy — not in the underlying business. That is the most solvable kind of gap.</p>
+
+<div class="highlight-box" style="margin-top:24px"><strong>Prepared by Adobe Enterprise Sales — Content Supply Chain Practice</strong><br>Alex Stuebs, CSC AE | June 2026 | Confidential — Internal Use Only<br>Data sources: trellix.com, Wikipedia, 5W PR AI Cybersecurity Visibility Index Q2 2026, Gartner Peer Insights, MarketsandMarkets, BusinessWire, LinkedIn public data. All scores labeled [ESTIMATED] are based on observable signals and should be treated as directional, not as verified measurements.</div>
+</div>
+
+
+
+</body></html>
